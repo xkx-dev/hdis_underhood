@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", "Calibri", Arial, sans-serif;
+    color: #1a1a1a; font-size: 10.3px; line-height: 1.5; margin: 0;
+  }
+  h1 { font-size: 22px; margin: 0 0 2px 0; letter-spacing: 0.5px; }
+  .subtitle { color: #555; font-size: 11px; margin-bottom: 6px; }
+  .contact { color: #444; font-size: 9.8px; margin-bottom: 10px; }
+  .contact span { margin-right: 14px; white-space: nowrap; }
+  h2 {
+    font-size: 12.5px; color: #fff; background: #2f5d8a;
+    padding: 3px 8px; margin: 14px 0 7px 0; border-radius: 2px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+  h3 { font-size: 11.3px; margin: 9px 0 3px 0; color: #1f3c5c; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .row .date { color: #666; font-size: 9.6px; white-space: nowrap; font-weight: 600; }
+  ul { margin: 3px 0 6px 0; padding-left: 16px; }
+  li { margin: 1.5px 0; }
+  .field { margin: 2px 0; }
+  .field b { color: #2f5d8a; }
+  .tag { color: #b25400; font-weight: 600; }
+  .metrics { background: #f3f7fb; border-left: 3px solid #2f5d8a; padding: 4px 8px; margin: 4px 0 6px 0; border-radius: 2px; }
+  .placeholder { color: #b00; font-weight: 600; }
+  .claim { color: #7a00b0; }
+  table.edu { width: 100%; border-collapse: collapse; }
+  table.edu td { padding: 1px 0; vertical-align: top; }
+  table.edu td.d { text-align: right; color: #666; font-weight: 600; white-space: nowrap; }
+  .skills b { color: #2f5d8a; }
+  .note { font-size: 8.6px; color: #999; border: 1px dashed #ccc; padding: 5px 8px; margin-bottom: 10px; border-radius: 3px; }
+  .avoid-break { break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<div class="note">
+  EDITING NOTE (delete before sending): Replace every <span class="placeholder">[PLACEHOLDER]</span> with your real info.
+  Lines marked <span class="claim">⟨claim⟩</span> describe "what I personally did" — keep only what you truly owned; soften the rest to "contributed to". All metrics are from real production telemetry.
+</div>
+
+<h1><span class="placeholder">[Your Name]</span></h1>
+<div class="subtitle">Senior Software Engineer — Distributed Systems / Backend / Platform Architecture</div>
+<div class="contact">
+  <span>📞 <span class="placeholder">[Phone]</span></span>
+  <span>✉ <span class="placeholder">[Email]</span></span>
+  <span>📍 <span class="placeholder">[Location]</span></span>
+  <span>💼 <span class="placeholder">[X] yrs experience</span></span>
+</div>
+
+<h2>Education</h2>
+<table class="edu">
+  <tr><td><b><span class="placeholder">[University]</span></b> — M.S., Computer Science</td><td class="d"><span class="placeholder">[Year–Year]</span></td></tr>
+  <tr><td><b><span class="placeholder">[University]</span></b> — B.S., Computer Science</td><td class="d"><span class="placeholder">[Year–Year]</span></td></tr>
+</table>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <div class="field"><b>Languages / Runtimes:</b> C# (.NET Framework 4.7.2 / .NET Standard 2.0 / .NET 8), KQL; multi-targeting, cross-platform (Windows + Linux/CBL-Mariner).</div>
+  <div class="field"><b>Distributed Systems:</b> high-concurrency services (peak ~220K RPS), distributed rate limiting (Redis + Lua admission control), queue-based load leveling, master/sub-job fan-out, elastic auto-scaling, idempotency &amp; consistency.</div>
+  <div class="field"><b>Data Engineering:</b> large-scale heterogeneous data integration / movement, streaming pipelines, range-partition parallelism, columnar (Apache Arrow/ADBC, Parquet/ORC/Delta/Iceberg), checkpoint resume.</div>
+  <div class="field"><b>Cloud &amp; Containers:</b> Azure (AKS / Batch / ACI / Key Vault / Service Bus / EV2), Docker, <b>Hyper-V isolated containers</b>, Managed Identity / OIDC federation, Istio service-mesh mTLS.</div>
+  <div class="field"><b>Reliability / Observability:</b> transient-fault retry, circuit breaking, Kusto/Geneva telemetry, BenchmarkDotNet performance benchmarking.</div>
+  <div class="field"><b>AI Engineering:</b> LLM multi-agent orchestration, Agent Skills (MCP integration), AI-assisted development &amp; ops-triage self-learning loop.</div>
+</div>
+
+<h2>Experience</h2>
+<div class="row"><h3>Microsoft — Azure Data Movement Team · Software Engineer</h3><span class="date"><span class="placeholder">[Year–Present]</span></span></div>
+<ul>
+  <li>Designed and developed <b>HybridDataIS</b>, the underlying data-movement engine powering Copy across <b>Azure Data Factory / Fabric / Synapse</b> — spanning both the data plane (transfer engine) and control plane (high-concurrency services, task scheduling).</li>
+  <li class="claim">⟨claim⟩ Led / contributed to the design and implementation of <span class="placeholder">[your module — e.g. a connector / parallel execution / security isolation / billing / auto-scaling]</span>.</li>
+  <li>Drove adoption of a data-driven <b>performance-engineering culture</b> (BenchmarkDotNet) and an <b>AI-assisted dev/ops toolchain</b> (multi-agent pipeline + self-learning triage loop).</li>
+</ul>
+<div class="row"><h3><span class="placeholder">[Previous Company]</span> · <span class="placeholder">[Title]</span></h3><span class="date"><span class="placeholder">[Year–Year]</span></span></div>
+<ul>
+  <li><span class="placeholder">[Previous role responsibilities — 1–2 lines]</span></li>
+</ul>
+
+<h2>Project Experience</h2>
+<p style="margin:2px 0 8px 0;"><b>HybridDataIS — Enterprise cloud-native data-movement platform</b> (the data-movement engine behind Azure Data Factory; industry analog: the engine layer of a managed AWS Glue / Fivetran / Airbyte). Organized below as a core engine plus five technical deep-dives, each backed by real production telemetry.</p>
+
+<div class="avoid-break">
+<h3>1 · Large-Scale Heterogeneous Data-Movement Engine (Core)</h3>
+<div class="field"><b>Overview:</b> A high-throughput, reliable, resumable engine that moves data between 100+ heterogeneous data sources, powering Copy for ADF / Fabric / Synapse across cloud and customer on-prem (hybrid) deployments.</div>
+<div class="field"><b>Business served:</b> Azure Data Factory, Fabric Data Factory, Synapse Data Movement, Data Mirroring; Copy / Lookup / GetMetadata activity types.</div>
+<div class="field"><b>Heterogeneous sources:</b> 100+ connectors (<b>114 sources / 82 sinks in production</b>) — RDBMS (SQL Server / Oracle / MySQL / PostgreSQL), warehouses (Snowflake / Synapse / Redshift / BigQuery), object stores (Azure Blob/ADLS / AWS S3 / Google GCS), SaaS (Salesforce / ServiceNow), Cosmos DB / Event Hubs.</div>
+<div class="field"><b>Frameworks:</b> in-house TransferRuntime streaming pipeline; Apache Arrow / ADBC columnar path; Parquet / ORC / Delta / Iceberg format plugins; gRPC inter-service comms.</div>
+<div class="metrics"><b>Scale (real telemetry):</b> ~416M activity runs/day, of which ~100M are Copy; serving ~178K subscriptions / 66K tenants. ~185 TB written per hour (PB/day class); single task peaks at <b>2,048-way parallelism</b> and <b>~1.3 GB/s</b>.</div>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>Staged streaming pipeline:</b> data flows through read → deserialize → type-convert → serialize → write, each a composable generic interface <code>IStage&lt;TInput,TOutput&gt;</code>; streaming (not full-load) handles data far larger than memory.</li>
+  <li><b>Range-partition parallelism + adaptive concurrency:</b> large objects split into partitions read by multiple workers; the write side throttles dynamically via a semaphore based on sink latency feedback to avoid overloading source/sink.</li>
+  <li><b>Buffer pool + backpressure:</b> fixed-size buffers reused from a pool with a global memory cap, taming GC pressure and OOM.</li>
+  <li><b>Checkpoint resume + idempotent commit:</b> records checkpoints (enumerated partitions / continuation tokens / remaining files) to resume from failure; parallel block uploads finalize via atomic concat for exactly-once-effect.</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[which of the above you led / implemented]</span>.</li>
+</ul>
+<div class="field"><b>Ops:</b> end-to-end telemetry into Kusto (CompleteActivityRuns, etc.) covering throughput / latency / parallelism / billing for capacity analysis and anomaly detection.</div>
+</div>
+
+<div class="avoid-break">
+<h3>2 · High-Concurrency Control Plane / Microservices (~220K RPS peak)</h3>
+<div class="field"><b>Overview:</b> The API-gateway + orchestration layer that withstands massive API traffic across dozens of regions, asynchronously queues and fairly schedules 100M+ tasks onto compute, and enforces multi-tenant isolation, rate limiting, and overload protection.</div>
+<div class="field"><b>Deployment footprint:</b> <b>56 regions</b>, <b>9 microservices</b>, <b>5 AKS scale units</b>, <b>~2,886 stateless pods</b>, multi-active.</div>
+<div class="field"><b>Frameworks:</b> gRPC bidirectional streaming (Bridge) + REST controllers (TaskManagement / TransferService / IRMS); nginx/Istio ingress; Redis distributed coordination.</div>
+<div class="metrics"><b>Scale (real telemetry):</b> ~15.3B inbound API requests/day, peak <b>~223K RPS</b> (median ~185K). Latency P50 ~18 ms / P95 ~809 ms / P99 ~2.2 s; success rate ~97.9%, server-error rate ~0.033% (3-nines+).</div>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>Distributed rate limiting / admission control:</b> cross-instance concurrency quota in Redis, atomic "check-then-reserve" via Lua, per-tenant-scope limits with reject-on-exhaustion, periodic reconcile to live instances (leaky-bucket reset).</li>
+  <li><b>Queue load-leveling + tenant fairness:</b> accept-and-enqueue returns immediately, workers consume async; partition-key routes tenants to isolated queues; Primary vs HeavyWeight queues prevent large jobs starving small ones.</li>
+  <li><b>Stateless horizontal scaling + fully async:</b> zero-state controllers, shared state externalized (Redis/Storage/Batch); request path fully <code>async/await + ConfigureAwait(false)</code>.</li>
+  <li><b>Resilience:</b> exponential-backoff retry + transient-fault detection + circuit breaking + non-fatal connection loss, sustaining 3-nines+ availability.</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[your part]</span>.</li>
+</ul>
+<div class="field"><b>Ops:</b> DOSGuard per-IP throttling as first gate; idempotency keys (ActivityId/RequestId) for dedup; Grafana/Geneva dashboards for volume / latency / reliability.</div>
+</div>
+
+<div class="avoid-break">
+<h3>3 · Security &amp; Multi-Tenant Isolation (Zero-Trust · Defense-in-Depth)</h3>
+<div class="field"><b>Overview:</b> A multi-tenant, zero-trust security architecture — tens of thousands of tenants share the platform yet are isolated across network / identity / execution / data, with each layer backstopping the next.</div>
+<div class="field"><b>Execution environments:</b> SHIR (customer-managed sandbox) / Azure Batch (public pools) / ACI (ephemeral containers in isolated networks); cloud pools optionally use <b>Hyper-V VM-level container isolation</b>.</div>
+<div class="field"><b>Frameworks:</b> Managed Identity + OIDC federation (WorkloadIdentityCredential); Key Vault; mTLS + client certificates; Istio service mesh.</div>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>Network isolation + ephemeral containers in isolated networks:</b> customer Managed VNet subnets; since persistent Batch pools can't enter the customer network, ACI spins up on-demand containers inside the customer subnet, terminating after each task with no cross-tenant reuse.</li>
+  <li><b>Hyper-V VM-level container isolation (hardcore highlight):</b> cloud multi-tenant pools can use Hyper-V isolation giving each task a dedicated kernel to prevent container escape; production explicitly splits <code>AdfHyperV</code> (strong isolation) vs <code>AdfNonHyperV</code> (shared kernel, low overhead) as an isolation-vs-cost trade-off.</li>
+  <li><b>Secretless credentials:</b> all Azure auth via User-Assigned Managed Identity + OIDC federation exchanging short-lived tokens — no keys/passwords stored or logged.</li>
+  <li><b>Execution isolation:</b> 100+ connectors loaded as sandboxed plugins; a single connector crash never takes down the runtime.</li>
+  <li><b>Tenant isolation:</b> TenantId/TenancyType scoping + per-tenant partitioned queues + scope quotas + independent data-plane token (<code>x-ms-dataplane-token</code>).</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[your part]</span>.</li>
+</ul>
+</div>
+
+<div class="avoid-break">
+<h3>4 · Hybrid Cloud / Cross-Environment Deployment &amp; Elastic Compute</h3>
+<div class="field"><b>Overview:</b> One engine runs both on cloud elastic compute (AKS + Batch auto-scaling pools) and on customer on-prem machines (self-hosted runtime), with a single codebase masking cloud/on-prem differences.</div>
+<div class="field"><b>Compute:</b> 5 cloud pool types (Elastic / Interactive / ManagedVNet / DataFlow / Interactive DataFlow); on-prem SHIR multi-node; Azure Batch / ACI / SHIR multi-backend.</div>
+<div class="metrics"><b>Scale (real telemetry · AutoScaleEvent):</b> <b>339 Batch accounts / ~1,371 pool instances / 57 regions</b>; single-pool peak <b>6,000 nodes</b>; <b>~65K auto-scale actions/day</b> (~28.8K up + ~35.9K down); fleet daily-peak supply in the tens-of-thousands of nodes.</div>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>Self-hosted runtime (SHIR):</b> central gateway agent + worker process pool, multi-node HA via shared state; connects to cloud over <b>outbound</b> Service Bus Relay (no inbound ports on-prem).</li>
+  <li><b>Cloud elasticity:</b> Batch AutoScaleFormula computes node count from queue depth with sliding-window smoothing; <b>A/B dual-pool flip</b> for zero-downtime deployment.</li>
+  <li><b>Same engine, any environment:</b> environment-agnostic core transfer logic; connectors decoupled from execution location; <code>ITransferContext</code> adapts the host (SHIR worker vs Azure IR task host).</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[your part]</span>.</li>
+</ul>
+</div>
+
+<div class="avoid-break">
+<h3>5 · Metering, Billing &amp; Cost Optimization (FinOps)</h3>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>DIU abstract billing:</b> abstracts compute as Data Integration Units, metered/reported by DIU×hours; distinct meters for cloud (AzureIR) vs on-prem (SelfhostedIR).</li>
+  <li><b>Per-GroupId billing aggregation:</b> previously each CopyList item billed separately, double-charging idle time; switched to aggregation by GroupId (group <code>min(start)→max(end)</code>), eliminating double-billing and simplifying customer invoices.</li>
+  <li><b>Parallel execution amortizes cost:</b> multiple copies run concurrently on one machine via semaphore (<code>N copies on 1 DIU &lt; N copies on N DIUs</code>), maximizing utilization.</li>
+  <li><b>Cost observability:</b> attribution by subscription/resource/meter (measured ~$285K/month for Table storage alone, with Copy job stores + task tables ~89%), pinpointing hotspots to drive optimization.</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[your part]</span>.</li>
+</ul>
+</div>
+
+<div class="avoid-break">
+<h3>6 · AI Multi-Agent Dev/Ops Toolchain (Differentiator)</h3>
+<div class="field"><b>Overview:</b> An LLM multi-agent toolchain for development and operations — a multi-agent pipeline on the dev side and a self-evolving triage loop on the ops side; aligned with industry standards (Anthropic Agent Skills spec + GitHub Copilot customization layers + AutoGen-style multi-agent orchestration).</div>
+<div class="field"><b>Frameworks:</b> Agent Skills (<code>SKILL.md</code> + YAML frontmatter, dynamically loaded); orchestration of 8 MCP servers (ADO / Kusto / ICM / PowerBI / Playwright, etc.).</div>
+<b>Key design &amp; contributions:</b>
+<ul>
+  <li><b>Multi-agent dev pipeline:</b> an orchestrator coordinates Design / Code / <b>adversarial Test</b> expert agents with human approval gates at each stage — AI as accelerator, not decision-maker.</li>
+  <li><b>Self-learning triage loop:</b> AI fails a case → engineer provides correct RCA → gap analysis → surgical skill-knowledge improvement → replay verification → auto-PR — "the AI learns it permanently."</li>
+  <li><b>Smart ops:</b> 6-phase ICM incident triage / 7-path AVA case routing / automated Kusto diagnostics; AI code review (Prompt-as-Config rules in natural language).</li>
+  <li class="claim">⟨claim⟩ <span class="placeholder">[which agents / skills / loop parts you designed or built]</span>.</li>
+</ul>
+<div class="field"><b>Value:</b> semi-automated ICM triage/RCA and code review, shortening triage time, capturing reusable domain knowledge, and improving review consistency.</div>
+</div>
+
+<div class="avoid-break">
+<h3>7 · Cross-Platform / Large-Codebase Engineering</h3>
+<ul>
+  <li><b>Multi-target + cross-OS:</b> ~1,250+ projects, multi-targeting (.NET 4.7.2 / netstandard2.0 / .NET 8) across Windows + Linux (CBL-Mariner); <code>OSDependent</code> abstracts away OS differences.</li>
+  <li><b>Containerized builds:</b> services/executors built into Windows (LTSC2022) and Linux (Mariner + .NET 8) dual images pushed to ACR; some images built with <code>docker build --isolation=hyperv</code>.</li>
+  <li><b>Engineering governance:</b> central package management keeps 1,250+ projects consistent; MSBuild Traversal parallel builds + strong-name signing.</li>
+</ul>
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Solid foundations in <b>distributed systems and data engineering</b>: end-to-end design and delivery of high-concurrency, security-isolation, elastic-scaling, and cost-optimization work in a real large-scale system (100M+ tasks/day, 10B+ API requests/day, ~220K RPS peak).</li>
+  <li><b>Hybrid profile:</b> strong in classic distributed systems and at the frontier of <b>LLM-agent engineering</b> (multi-agent dev pipeline + self-learning ops loop).</li>
+  <li><b>Data-driven and rigorous:</b> optimize via BenchmarkDotNet measurements, quantify system behavior via telemetry, and make honest engineering trade-offs (e.g., Hyper-V isolation vs cost).</li>
+</ul>
+
+</body>
+</html>
